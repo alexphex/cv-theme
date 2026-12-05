@@ -14,7 +14,7 @@
 <!-- wp:column {"width":"66.66%"} -->
 <div class="wp-block-column" style="flex-basis:66.66%">
 <!-- wp:paragraph {"className":"eyebrow"} -->
-<p class="eyebrow">WordPress Developer_1</p>
+<p class="eyebrow">WordPress Developer</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":1} -->
