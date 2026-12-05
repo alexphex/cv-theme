@@ -1,0 +1,95 @@
+.case-card {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	height: 100%;
+	box-sizing: border-box;
+	background: var(--wp--preset--color--surface-container);
+	border: 1px solid var(--wp--preset--color--outline-variant);
+	border-radius: var(--wp--custom--radius--md);
+	padding: 24px;
+	transition: border-color 150ms ease-out;
+}
+.case-card:hover {
+	border-color: var(--wp--preset--color--primary);
+}
+.case-card > * {
+	margin: 0;
+}
+
+.case-card__shot {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: 176px;
+	box-sizing: border-box;
+	padding: 16px;
+	background: var(--wp--preset--color--surface-container-low);
+	border: 1px solid var(--wp--preset--color--outline-variant);
+	border-radius: var(--wp--custom--radius--base);
+}
+.case-card__shot-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	font-family: var(--wp--preset--font-family--mono);
+	font-size: var(--wp--preset--font-size--label-md);
+	color: var(--wp--preset--color--on-surface-variant);
+}
+.case-card__shot-bar i {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: var(--wp--preset--color--primary);
+}
+.case-card__shot-body {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	gap: 8px;
+	height: 80px;
+}
+.case-card__shot-body b {
+	background: var(--wp--preset--color--surface-container);
+	border: 1px solid var(--wp--preset--color--outline-variant);
+	border-radius: var(--wp--custom--radius--sm);
+}
+
+.case-card__chip {
+	align-self: flex-start;
+	padding: 4px 12px;
+	border-radius: 9999px;
+	background: var(--wp--preset--color--primary-container);
+	color: var(--wp--preset--color--on-primary-container);
+	font-size: var(--wp--preset--font-size--label-md);
+	font-weight: 500;
+	line-height: 16px;
+}
+
+.case-card__body {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+.case-card__body > * {
+	margin: 0;
+}
+.case-card__text {
+	font-size: var(--wp--preset--font-size--body-sm);
+	line-height: 1.45;
+	color: var(--wp--preset--color--on-surface-variant);
+}
+.case-card__text strong {
+	color: var(--wp--preset--color--on-surface);
+	font-weight: 600;
+}
+.case-card__text--built {
+	color: var(--wp--preset--color--on-surface);
+}
+
+.case-card__link {
+	margin-top: auto;
+	padding-top: 16px;
+	border-top: 1px solid var(--wp--preset--color--outline-variant);
+	font-size: var(--wp--preset--font-size--body-sm);
+	font-weight: 600;
+}

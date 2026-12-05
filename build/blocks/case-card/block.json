@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "cv-theme/case-card",
+  "title": "Case Card",
+  "category": "theme",
+  "icon": "portfolio",
+  "description": "Project card with platform tag, task and result.",
+  "textdomain": "cv-theme",
+  "attributes": {
+    "platform": {
+      "type": "string",
+      "default": "WordPress"
+    },
+    "siteLabel": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "task": {
+      "type": "string",
+      "default": ""
+    },
+    "built": {
+      "type": "string",
+      "default": ""
+    },
+    "url": {
+      "type": "string",
+      "default": ""
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "editorScript": "file:./index.js",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}
