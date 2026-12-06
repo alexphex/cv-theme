@@ -93,3 +93,13 @@
 	font-size: var(--wp--preset--font-size--body-sm);
 	font-weight: 600;
 }
+
+.case-card__image {
+	display: block;
+	width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+	border: 1px solid var(--wp--preset--color--outline-variant);
+	border-radius: var(--wp--custom--radius--base);
+}

@@ -13,7 +13,8 @@
     "title": { "type": "string", "default": "" },
     "task": { "type": "string", "default": "" },
     "built": { "type": "string", "default": "" },
-    "url": { "type": "string", "default": "" }
+    "url": { "type": "string", "default": "" },
+    "image": { "type": "string", "default": "" }
   },
   "supports": { "html": false },
   "editorScript": "file:./index.js",

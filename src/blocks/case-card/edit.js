@@ -8,7 +8,7 @@ const PLATFORMS = [ 'WordPress', 'WooCommerce', 'Automation', 'Shopify' ].map( (
 } ) );
 
 export default function Edit( { attributes, setAttributes } ) {
-	const { platform, siteLabel, title, task, built, url } = attributes;
+	const { platform, siteLabel, title, task, built, url, image } = attributes;
 	const blockProps = useBlockProps( { className: 'case-card' } );
 
 	return (
@@ -33,6 +33,12 @@ export default function Edit( { attributes, setAttributes } ) {
 						type="url"
 						value={ url }
 						onChange={ ( value ) => setAttributes( { url: value } ) }
+						__nextHasNoMarginBottom
+					/>
+					<TextControl
+						label={ __( 'Image file name (no extension)', 'cv-theme' ) }
+						value={ image }
+						onChange={ ( value ) => setAttributes( { image: value } ) }
 						__nextHasNoMarginBottom
 					/>
 				</PanelBody>
